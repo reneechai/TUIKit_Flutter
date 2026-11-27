@@ -30,7 +30,7 @@ class GenerateTestUserSig {
   /// 可用 `--dart-define=LIVEKIT_SDKAPPID=xxx` 覆盖。
   static const int sdkAppID = int.fromEnvironment(
     'LIVEKIT_SDKAPPID',
-    defaultValue: 0,
+    defaultValue: 1400704311,
   );
 
   /// 签名有效期，不建议设置过短。
@@ -53,13 +53,13 @@ class GenerateTestUserSig {
   /// 可用 `--dart-define=LIVEKIT_SECRETKEY=xxx` 覆盖，正式包应传入空串并改用服务端下发的 UserSig。
   static const String _secretKey = String.fromEnvironment(
     'LIVEKIT_SECRETKEY',
-    defaultValue: '',
+    defaultValue: 'f466445b65ad86a830221a3cbb26ff8a402cda22a1c362d10866bd27e95b4422',
   );
 
   /// 腾讯特效 License，与 iOS、Android 原生接入 App 保持一致。
   static const String tencentEffectLicenseURL =
-      '';
-  static const String tencentEffectLicenseKey = '';
+      'https://license.vod2.myqcloud.com/license/v2/1252463788_1/v_cube.license';
+  static const String tencentEffectLicenseKey = 'f5109b0ec0ba0027f809cb947d204c65';
 
   /// 服务端下发的 UserSig。配置后优先使用，客户端不再参与签名计算。
   ///

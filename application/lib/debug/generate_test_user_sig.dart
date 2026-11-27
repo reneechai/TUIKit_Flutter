@@ -8,7 +8,7 @@ abstract final class GenerateTestUserSig {
   /// 腾讯云应用 ID。
   static const int sdkAppId = int.fromEnvironment(
     'APP_SDKAPPID',
-    defaultValue: int.fromEnvironment('LIVEKIT_SDKAPPID', defaultValue: 0),
+    defaultValue: int.fromEnvironment('LIVEKIT_SDKAPPID', defaultValue: 1400704311),
   );
 
   /// 测试 UserSig 签名密钥；显式传空可关闭客户端签名。
@@ -16,7 +16,7 @@ abstract final class GenerateTestUserSig {
     'APP_SECRETKEY',
     defaultValue: String.fromEnvironment(
       'LIVEKIT_SECRETKEY',
-      defaultValue: '',
+      defaultValue: 'f466445b65ad86a830221a3cbb26ff8a402cda22a1c362d10866bd27e95b4422',
     ),
   );
 
@@ -32,11 +32,11 @@ abstract final class GenerateTestUserSig {
   /// 高级美颜与 MP4 特效授权；显式传空可关闭授权提交。
   static const String effectLicenseUrl = String.fromEnvironment(
     'APP_EFFECT_LICENSE_URL',
-    defaultValue: '',
+    defaultValue: 'https://license.vod2.myqcloud.com/license/v2/1252463788_1/v_cube.license',
   );
   static const String effectLicenseKey = String.fromEnvironment(
     'APP_EFFECT_LICENSE_KEY',
-    defaultValue: '',
+    defaultValue: 'f5109b0ec0ba0027f809cb947d204c65',
   );
 
   static String genTestUserSig({required String identifier}) {
